@@ -32,7 +32,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-          NOTION_DB_URL: ${{ secrets.NOTION_DB_URL }}
+          NOTION_DB_ID: ${{ secrets.NOTION_DB_ID }}   
 
       - name: Upload logs
         if: always()
